@@ -134,16 +134,16 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #083fa1; 
-  width: 71.987%;
+  width: 71.876%;
 " class="progress-item"></span><span style="
   background-color: #800000; 
-  width: 27.700%;
+  width: 27.813%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
   width: 0.130%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 0.128%;
+  width: 0.127%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
   width: 0.037%;
@@ -176,7 +176,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Markdown</span>
-  <span class="percent">71.99%</span>
+  <span class="percent">71.88%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -192,7 +192,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Adblock Filter List</span>
-  <span class="percent">27.70%</span>
+  <span class="percent">27.81%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
