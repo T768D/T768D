@@ -134,25 +134,25 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #083fa1; 
-  width: 67.002%;
+  width: 85.449%;
 " class="progress-item"></span><span style="
   background-color: #800000; 
-  width: 32.707%;
+  width: 14.181%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 0.121%;
+  width: 0.154%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 0.119%;
+  width: 0.151%;
 " class="progress-item"></span><span style="
   background-color: #3178c6; 
-  width: 0.035%;
+  width: 0.044%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.012%;
+  width: 0.015%;
 " class="progress-item"></span><span style="
   background-color: #427819; 
-  width: 0.004%;
+  width: 0.005%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
   width: 0.001%;
@@ -176,7 +176,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Markdown</span>
-  <span class="percent">67.00%</span>
+  <span class="percent">85.45%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -192,7 +192,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Adblock Filter List</span>
-  <span class="percent">32.71%</span>
+  <span class="percent">14.18%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -208,7 +208,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">0.12%</span>
+  <span class="percent">0.15%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -224,7 +224,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Zig</span>
-  <span class="percent">0.12%</span>
+  <span class="percent">0.15%</span>
 </li>
 <li style="animation-delay: 750ms;">
   <svg 
@@ -240,7 +240,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">0.03%</span>
+  <span class="percent">0.04%</span>
 </li>
 <li style="animation-delay: 900ms;">
   <svg 
